@@ -1,0 +1,11 @@
+# chzhshch.blog：缠中说禅博客全集。全站公开，欢迎搜索引擎与 AI 抓取。
+# 文章清单见 /llms.txt，《教你炒股票》108 课目录见 /categories/stocks/
+
+User-agent: *
+Allow: /
+
+# 谷歌的 AI 用途单独用这个名字识别，这里明确写上允许。
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://chzhshch.blog/sitemap.xml
